@@ -1,7 +1,7 @@
 # About the Founder
 
 ## Alaeddine Boubaker
-AI & Sustainability Researcher | Entrepreneur | DBA Candidate | Guest Lecturer
+AI & Sustainability Researcher | AI-Engineer | DBA Candidate | Guest Lecturer
 
 Alaeddine Boubaker is a Tunisian-German data scientist and sustainability innovation researcher working at the intersection of Artificial Intelligence, ESG analytics, and Sustainable Development Goals (SDGs).
 
@@ -10,6 +10,7 @@ He is the creator of EcoScopeAI, an AI-driven sustainability intelligence framew
 ---
 
 ## 🎓 Academic & Professional Profile
+• AI-Engineer & Data scientist
 • Doctorate of Business Administration (DBA) candidate – Sustainability & AI  
 • Guest Lecturer in Data Science, AI, and Sustainability  
 • Rapporteur & Speaker at international conferences  
