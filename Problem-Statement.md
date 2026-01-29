@@ -1,25 +1,32 @@
 # Problem Statement
 
-Sustainability compliance is becoming mandatory worldwide (CSRD, CBAM, ESG regulations).  
+Climate reporting and carbon accounting are becoming mandatory worldwide (CSRD, CBAM, ISO standards).
 
-However:
+However, current solutions face major barriers:
 
-• SMEs lack expertise and tools  
-• Carbon accounting is manual and expensive  
-• Data is scattered across Excel/ERP/PDF  
-• Reporting takes weeks  
-• Decisions are reactive, not predictive  
+## Structural Challenges
 
-Most existing ESG tools are:
+• Proprietary ESG software with vendor lock-in  
+• High costs for SMEs  
+• Limited emission datasets outside EU/UK  
+• Non-transparent calculation methods  
+• Lack of reproducibility for research  
+• Poor interoperability between tools  
 
-❌ Enterprise-only  
-❌ Expensive  
-❌ Complex  
-❌ Not adapted to emerging markets  
+## Global Gap
 
----
+There is no:
 
-## Gap
-There is no affordable, AI-driven sustainability intelligence system designed specifically for SMEs.
+• open global emission factor dataset  
+• open carbon accounting engine  
+• open sustainability data infrastructure  
+• public research platform for supply chains  
+
+This prevents SMEs, researchers, and developing economies from participating in sustainable trade.
+
+## Our Hypothesis
+
+Open digital infrastructure + open science + AI  
+= scalable and affordable sustainability compliance
 
 EcoScopeAI addresses this gap.
