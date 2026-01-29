@@ -1,41 +1,39 @@
-# Solution – EcoScopeAI Platform
+# Solution – EcoScopeAI Infrastructure
 
-EcoScopeAI is an AI-enabled sustainability intelligence platform that integrates carbon accounting, ESG analytics, and predictive modeling into one system.
+EcoScopeAI is designed as **open digital public infrastructure**, not a proprietary product.
 
----
+It provides foundational building blocks for sustainability intelligence.
 
-## Core Capabilities
+## Core Components
 
-### 1️⃣ Data Integration
-• Excel / CSV / ERP imports  
-• Manual forms  
-• IoT-ready connectors  
+### 1. Open Emission Factor Dataset
+Global emission factors harmonized across:
+• Europe
+• Africa
+• Asia
+• Americas
+• Australia
 
-### 2️⃣ Carbon Accounting
-• Scope 1–3 calculations  
-• Emission factor libraries  
-• Automated reports  
+### 2. Carbon Accounting Engine
+ISO 14064 / 14067 compliant
+• Scope 1–2–3 calculations
+• product footprints
+• supply-chain footprints
 
-### 3️⃣ ESG Analytics
-• KPI dashboards  
-• SDG mapping  
-• Compliance tracking  
+### 3. AI Analytics
+• forecasting emissions
+• anomaly detection
+• predictive maintenance
+• risk assessment
 
-### 4️⃣ AI Intelligence
-• Emission forecasting  
-• Risk detection  
-• Scenario simulations  
-• Optimization recommendations  
+### 4. Open APIs
+• integration with ERP systems
+• reporting automation
+• CSRD/CBAM readiness
 
-### 5️⃣ Reporting
-• CSRD-ready  
-• ESG exports  
-• PDF/Excel/PowerBI  
+### 5. Research Commons
+• reproducible methods
+• academic collaboration
+• open publications
 
----
-
-## Value Proposition
-• Reduce reporting time by 70–80%  
-• Lower compliance cost  
-• Improve sustainability decisions  
-• Enable SMEs to compete globally
+EcoScopeAI acts as an **infrastructure layer others can build on**.
