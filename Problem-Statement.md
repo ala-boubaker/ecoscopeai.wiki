@@ -11,6 +11,7 @@ However:
 • Decisions are reactive, not predictive  
 
 Most existing ESG tools are:
+
 ❌ Enterprise-only  
 ❌ Expensive  
 ❌ Complex  
