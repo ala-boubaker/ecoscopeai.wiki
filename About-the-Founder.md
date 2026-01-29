@@ -1,7 +1,7 @@
 # About the Founder
 
 ## Alaeddine Boubaker
-AI & Sustainability Researcher | AI-Engineer | DBA Candidate | Guest Lecturer
+Data Scientist & AI Engineer | DBA Candidat | Sustainability Researcher | International Lecturer & Speaker (Tunisia, Vietnam, Spain, Dubai, London) | Published Author (Scopus, Routledge, Nova) | AI × Sustainability | SDGs • CSRD • CBAM
 
 Alaeddine Boubaker is a Tunisian-German data scientist and sustainability innovation researcher working at the intersection of Artificial Intelligence, ESG analytics, and Sustainable Development Goals (SDGs).
 
