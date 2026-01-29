@@ -1,19 +1,19 @@
 # Roadmap
 
 ## 2025
-• Prototype completed  
-• Research publications  
-• Pilot testing  
+• First Prototype completed  
+• Research publications   
 
 ## 2026
-• First SME pilots  
-• SaaS platform  
-• Consulting services launch  
+• First SME pilots testing   
+• EU funding proposals 
+• Regional adaptations (Arab/Africa/Asia/America) 
+• Research publications  
 
-## 2027
-• EU funding proposals  
-• Regional adaptations (Arab/Africa/Asia)  
-• Enterprise partnerships  
+## 2027 
+• Consulting services launch  
+• Enterprise partnerships 
+• SaaS platform   
 
 ## Vision
 EcoScopeAI becomes the leading sustainability intelligence platform for SMEs worldwide.
