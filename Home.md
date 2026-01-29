@@ -1,69 +1,79 @@
 # 🌍 EcoScopeAI
+## Open Emission Intelligence Infrastructure for Sustainable Supply Chains
 
-## AI-Driven Sustainability Intelligence for SMEs and Emerging Economies
+EcoScopeAI is an open-source research and development platform that builds **digital public infrastructure for carbon accounting, sustainability analytics, and climate compliance**.
 
-EcoScopeAI is an AI-powered platform that helps organizations measure, predict, and reduce their environmental footprint using automated carbon accounting, ESG analytics, and intelligent decision support.
+Instead of proprietary ESG tools, EcoScopeAI develops:
 
-Designed especially for SMEs and emerging markets, EcoScopeAI transforms sustainability reporting from a manual compliance burden into a real-time, data-driven management tool.
+• open emission factor datasets  
+• open carbon calculation engines  
+• open APIs and data standards  
+• ISO 14064 / ISO 14067 compliant methodologies  
+• AI-driven sustainability intelligence  
+
+The mission is to make **environmental intelligence accessible to everyone**, especially SMEs, researchers, public institutions, and emerging economies.
 
 ---
 
-## 🚀 Why EcoScopeAI?
+## 🚀 Vision
 
-• Automates carbon accounting (Scope 1–3)  
-• Simplifies ESG reporting (CSRD, SDGs, CBAM-ready)  
-• Uses AI to forecast emissions & risks  
-• Supports SMEs with affordable digital tools  
-• Bridges research → policy → business  
+To create a **global, interoperable sustainability data space** that enables:
+
+• transparent supply chains  
+• affordable carbon accounting  
+• CSRD & CBAM readiness  
+• evidence-based climate policy  
+• digital sovereignty for SMEs  
+
+EcoScopeAI supports the transition toward **sustainable and traceable global trade**.
+
+---
+
+## ❓ Why EcoScopeAI?
+
+Current carbon software is often:
+
+❌ proprietary  
+❌ expensive  
+❌ region-limited  
+❌ inaccessible to SMEs  
+❌ not reproducible for research  
+
+EcoScopeAI provides:
+
+✅ open infrastructure  
+✅ open datasets  
+✅ open APIs  
+✅ research collaboration  
+✅ reusable building blocks  
+
+So anyone can build sustainability solutions on top.
 
 ---
 
 ## 🧩 What We Provide
 
-• Carbon footprint calculators  
-• ESG dashboards  
+• Open emission factor database  
+• Scope 1–2–3 carbon calculators  
+• ISO-compliant accounting engine  
 • AI forecasting models  
-• Automated reports  
-• Decision-support tools  
-• Cloud-based platform  
+• Supply-chain footprint analysis  
+• CSRD/CBAM reporting support  
+• Open documentation & standards  
+• Reproducible research methods  
 
----
-
-## 📸 Demo & Screenshots
-
-See the platform in action:  
-👉 [[Demo & Screenshots]]
-
----
-
-## 📘 Learn More
-
-• [[Problem Statement]] – Sustainability challenges SMEs face  
-• [[Solution (EcoScopeAI Platform)]] – How our system works  
-• [[Use Cases]] – Real-world applications  
-• [[Architecture]] – Technical design  
-• [[Roadmap]] – Development & scaling plan  
-• [[Partnerships & Funding]] – Collaboration & funding opportunities  
-• [[Research & Publications]] – Scientific background  
-• [[About the Founder]] – Experience & leadership  
-• [[Contact]] – Get in touch  
+All components are released under open licenses.
 
 ---
 
 ## 🤝 Collaboration
 
-We are actively seeking:
+We collaborate with:
 
-• Pilot customers  
-• Research partners  
-• EU/Horizon/Erasmus consortia  
-• Sustainability experts (SSH)  
-• Investors & innovation programs  
+• universities  
+• research centers  
+• SMEs  
+• policymakers  
+• open-source communities  
 
-If interested → [[Contact]]
-
----
-
-## 📌 Mission
-
-Make sustainability intelligence accessible, affordable, and actionable for every organization — not just large enterprises.
+Join us to co-create an **open climate intelligence ecosystem**.
