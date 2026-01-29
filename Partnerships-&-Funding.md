@@ -1,32 +1,24 @@
 # Partnerships & Funding
 
-We seek collaborations with:
+EcoScopeAI is developed through research collaboration.
 
-• SMEs for pilot projects  
-• Sustainability consultants  
-• Universities  
-• Research labs  
-• EU/Horizon projects  
-• ESG data providers  
+## We collaborate with
+• universities
+• sustainability institutes
+• SMEs
+• NGOs
+• policymakers
 
----
+## Current Activities
+• pilot testing with companies
+• joint research with universities
+• dataset creation
+• open-source development
 
-## Funding Interests
-• Horizon Europe  
-• Digital Europe  
-• Erasmus+  
-• Climate innovation funds  
-• Impact investors  
+## Funding Targets
+• NLnet (open digital infrastructure)
+• Erasmus+ (education & centers of excellence)
+• Horizon Europe
+• research grants
 
----
-
-## What we offer
-• AI technology  
-• Research expertise  
-• Rapid prototyping  
-• Sustainability analytics  
-
----
-
-## Contact for collaboration
-LinkedIn: https://www.linkedin.com/in/alaa-boubaker/
+We welcome partners for pilots, research, and co-development.
