@@ -1,19 +1,21 @@
 # Roadmap
 
-## 2025
-• First Prototype completed  
-• Research publications   
+## Phase 1 – Open Core Infrastructure
+• emission factor dataset
+• ISO engine
+• open repository
 
-## 2026
-• First SME pilots testing   
-• EU funding proposals 
-• Regional adaptations (Arab/Africa/Asia/America) 
-• Research publications  
+## Phase 2 – Research Pilots
+• SMEs
+• supply chains
+• university collaborations
 
-## 2027 
-• Consulting services launch  
-• Enterprise partnerships 
-• SaaS platform   
+## Phase 3 – Global Expansion
+• regional datasets
+• open standards
+• ecosystem contributors
 
-## Vision
-EcoScopeAI becomes the leading sustainability intelligence platform for SMEs worldwide.
+## Phase 4 – Education & Policy
+• teaching materials
+• conferences
+• policy tools
