@@ -1,178 +1,195 @@
 📚 Research & Publications
-My research sits at the intersection of Artificial Intelligence, Sustainability, ESG reporting, ClimateTech, and Financial Analytics.
-It directly informs the architecture and methodology behind EcoScopeAI.
+🔬 Research Vision
 
-Focus areas include:
-• AI-driven carbon accounting
-• ESG & CSRD/CBAM compliance automation
-• Sustainable supply chains
-• Predictive maintenance & emissions reduction
-• Fraud detection & anomaly analytics
-• Data-driven sustainability intelligence
+My research sits at the intersection of:
 
-🌍 Sustainability & ClimateTech Research
-🟢 AI-Augmented Carbon Accounting with EcoScopeAI
-Strengthening SDG 12 & 13 through CSRD and CBAM Integration
+• Artificial Intelligence
+• Sustainability & ClimateTech
+• ESG / CSRD / CBAM compliance
+• Sustainable Supply Chains
+• Predictive Analytics & Fraud Detection
 
-📅 Conference: World Sustainable Development Outlook 2025
-London, UK | 2–4 Dec 2025
-Organizer: World Association for Sustainable Development (WASD)
+All research directly informs the scientific architecture and algorithms behind EcoScopeAI, transforming academic innovation into deployable sustainability technology for SMEs and emerging economies.
 
-🔗 Publication:
-https://wasdlibrary.org/download/outlook2025-ai-augmented-carbon-accounting-ecoscopeai/
+🌍 Why This Research Matters
 
-Overview
-Introduces EcoScopeAI, an AI-powered carbon accounting platform that:
-• automates Scope 1–3 emission calculation
-• integrates CSRD & CBAM compliance
-• enables real-time ESG monitoring
-• reduces reporting complexity for SMEs
+• Enables automated carbon accounting (Scope 1–3)
+• Reduces compliance cost for SMEs
+• Supports CSRD & CBAM readiness
+• Improves sustainable decision-making with AI
+• Bridges research → policy → industry → startups
 
-The paper proposes a scalable digital architecture combining data pipelines, emission factor engines, and predictive analytics to transform sustainability reporting from manual compliance into intelligent decision support.
+🟢 Sustainability & ClimateTech Research
+🌱 AI-Augmented Carbon Accounting with EcoScopeAI
+Strengthening SDG 12 & SDG 13 through CSRD and CBAM Integration
 
-Relevance to EcoScopeAI
-Core scientific foundation of the platform.
-
-Citation (Google Scholar style)
-Boubaker, A. (2025). AI-Augmented Carbon Accounting with EcoScopeAI: Strengthening SDG 12 & 13 through CSRD and CBAM Integration. World Sustainable Development Outlook 2025, WASD, London. https://wasdlibrary.org/download/outlook2025-ai-augmented-carbon-accounting-ecoscopeai/
-
-🟢 Toward Sustainable Industry
-Using AI for Predictive Maintenance and CO₂ Emission Forecasting (ISO 14064)
-
-📅 Conference: 11th International Conference on Green Energy & Environmental Engineering (GEEE-2025)
-Tunisia | 28 April 2025
-
-🔗 Publication:
-https://cnpsi.com/PET/Document/260612x.html
+📍 Conference: World Sustainable Development Outlook 2025 – London, UK
+📅 2–4 Dec 2025
+🏛 Organizer: World Association for Sustainable Development (WASD)
+🔗 Publication: https://wasdlibrary.org/download/outlook2025-ai-augmented-carbon-accounting-ecoscopeai/
 
 Overview
-This research develops an AI-based predictive maintenance framework to:
-• reduce equipment failure
-• optimize energy consumption
-• forecast CO₂ emissions
-• support ISO 14064 compliance
 
-Using sensor data + machine learning, the system predicts failures and emissions simultaneously, enabling low-carbon industrial operations.
+Introduces EcoScopeAI, an AI-powered carbon accounting framework that:
 
-Relevance to EcoScopeAI
-Supports:
-• industrial emissions tracking
-• IoT sustainability analytics
-• operational optimization
+• automates Scope 1–3 emissions
+• integrates CSRD & CBAM reporting
+• provides real-time ESG analytics
+• reduces manual compliance burden for SMEs
 
-Citation
-Boubaker, A. (2025). Toward Sustainable Industry: Using AI for Predictive Maintenance and CO₂ Emission Forecasting in Compliance with ISO 14064. Proceedings of GEEE-2025, Tunisia. https://cnpsi.com/PET/Document/260612x.html
+Proposes a scalable architecture combining:
+• data pipelines
+• emission-factor engines
+• predictive analytics
+• explainable AI dashboards
 
-💼 Sustainable Supply Chains & Global Trade
-🟢 The Sustainability Spectrum: AI Meets Global Trade
-AI for Sustainable Supply Chains & Green Commerce
+🎯 Impact
 
-🏆 Award Winning Research
-📅 Conference: Innovating for Impact Conference
-Manipal Academy of Higher Education (MAHE), Dubai | 19–20 Feb 2025
+Core scientific foundation of EcoScopeAI platform.
 
-Awards
-🏆 Innovative Research Award – Supply Chain Domain
+🏭 Toward Sustainable Industry
+AI for Predictive Maintenance & CO₂ Emission Forecasting (ISO 14064)
+
+📍 Conference: 11th International Conference on Green Energy & Environmental Engineering (GEEE-2025) – Tunisia
+📅 28 April 2025
+🔗 Link: https://cnpsi.com/PET/Document/260612x.html
 
 Overview
-Examines how AI improves:
-• supply-chain efficiency
-• carbon reduction
-• logistics optimization
-• green innovation
 
-Demonstrates how AI-driven trade analytics can balance economic growth with environmental sustainability.
-Relevance to EcoScopeAI
-Provides:
-• supply-chain footprint modeling
-• trade emissions analytics
-• ESG risk mapping
+Develops AI models for:
 
-Citation
-Boubaker, A. (2025). The Sustainability Spectrum: AI Meets Global Trade. Innovating for Impact Conference, MAHE Dubai. Awarded Innovative Research Award – Supply Chain Domain.
+• predictive maintenance of industrial equipment
+• CO₂ emission forecasting
+• ISO 14064 compliance monitoring
 
-📊 Financial AI, Fraud Detection & Market Intelligence
-🟢 Predicting Stock Behaviour in Anomalous Markets
-A Machine Learning Approach to the Wirecard Financial Case
+Demonstrates how machine learning reduces:
+• downtime
+• energy waste
+• operational emissions
 
-🏆 Double Award Winner
-📅 Conference: Indo–Spain GCISMM-25
-Salamanca, Spain | 10–11 June 2025
+🎯 Impact
 
-🔗 Publication:
-https://novapublishers.com/shop/digital-horizons-innovating-public-administration-engineering-and-sustainable-business/
+Extends EcoScopeAI toward industrial decarbonisation & smart manufacturing.
 
-Awards
-🏆 Best Researcher in Fraud Detection and AI
-🏆 Best Paper Award
+🟢 Sustainable Supply Chain & Trade Research
+🚚 The Sustainability Spectrum: AI Meets Global Trade
+
+📍 Conference: Innovating for Impact Conference – Dubai, UAE
+📅 19–20 Feb 2025
+🏛 Manipal Academy of Higher Education (MAHE) | Rushford Business School | Confab 360
+
+🏆 Awards
+
+• Innovative Research Award – Supply Chain Domain
 
 Overview
-Develops a fraud detection framework using:
-• Isolation Forest
-• XGBoost
-• BERT sentiment analysis
-• anomaly signals
 
-Applied to the Wirecard scandal, the model enables early detection of financial irregularities.
-Relevance to EcoScopeAI
-Methods reused for:
-• anomaly detection
-• ESG risk alerts
-• suspicious reporting detection
+Explores how AI enhances:
 
-Citation
-Boubaker, A. (2025). Predicting Stock Behaviour in Anomalous Markets: A Machine Learning Approach to the Wirecard Financial Case. In Digital Horizons. Nova Science Publishers. https://novapublishers.com/shop/digital-horizons-innovating-public-administration-engineering-and-sustainable-business/
+• sustainable supply chains
+• green logistics
+• trade efficiency
+• ESG-driven decision systems
 
-🟢 Predictive Analysis of Stock Prices Based on Social Media Data
-📅 Published: Routledge, Taylor & Francis (2025)
+Research later published as a chapter in:
 
-🔗 Publication:
+🔗 Routledge – Green Policies and Practices
 https://www.routledge.com/Green-Policies-and-Practices/Thu-Kumar-Huong/p/book/9781041240723
 
+🎯 Impact
+
+Forms the basis for EcoScopeAI supply-chain intelligence modules.
+
+🟢 Financial AI & Risk Analytics Research
+📈 Predicting Stock Behaviour in Anomalous Markets
+A Machine Learning Approach to the Wirecard Case
+
+📍 Conference: Indo–Spain Global Conference on Information Systems, Management & Marketing (GCISMM-25) – Salamanca, Spain
+📅 10–11 June 2025
+🏛 University of Salamanca collaboration
+
+🏆 Awards
+
+• Best Researcher in Fraud Detection & AI
+• Best Paper Award
+
+🔗 Publication (Nova Science Publishers):
+https://novapublishers.com/shop/digital-horizons-innovating-public-administration-engineering-and-sustainable-business/
+
 Overview
+
+Combines:
+
+• Isolation Forest (anomaly detection)
+• XGBoost (prediction)
+• NLP sentiment analysis
+
+for early fraud detection and market-risk forecasting.
+
+🎯 Impact
+
+Provides anomaly detection techniques later reused inside EcoScopeAI risk engines.
+
+📊 Predictive Analysis of Stock Prices Based on Social Media Data
+
+📘 Book Chapter: Routledge – Green Policies and Practices
+🔗 https://www.routledge.com/Green-Policies-and-Practices/Thu-Kumar-Huong/p/book/9781041240723
+
+Overview
+
 Applies:
+
 • sentiment analysis
-• ML forecasting
-• ESG risk assessment
-• market behavior modeling
+• ESG risk scoring
+• financial indicators
 
-Shows how social sentiment predicts financial volatility and long-term stock value.
+to predict stock performance using social signals.
 
-Relevance to EcoScopeAI
-Foundation for:
-• sentiment intelligence
-• decision support
-• risk analytics modules
+Shows that combining AI + ESG metrics improves forecasting accuracy.
 
-Citation
-Boubaker, A. (2025). Predictive Analysis of Stock Prices Based on Social Media Data. In Green Policies and Practices. Routledge. https://www.routledge.com/Green-Policies-and-Practices/Thu-Kumar-Huong/p/book/9781041240723
+🎯 Impact
 
-🎓 Engineering Education & SDGs
-🟢 Integrating the UN Sustainable Development Goals into Engineering Education
+Strengthened EcoScopeAI’s predictive analytics & decision intelligence models.
+
+🟢 Education & SDGs Research
+🎓 Integrating the UN Sustainable Development Goals into Engineering Education
 Pedagogical Approaches and Challenges
 
-📅 Conference: Vietnam | 22 Oct 2025
-📅 Journal: International Journal of Engineering Pedagogy (iJEP)
+📍 Conference: Vietnam International Conference – 22 Oct 2025
+📘 Journal: International Journal of Engineering Pedagogy (iJEP)
 
 Overview
-Explores integrating SDGs into engineering curricula through:
+
+Investigates how SDGs can be embedded into engineering curricula through:
+
 • project-based learning
 • interdisciplinary collaboration
-• climate literacy
+• sustainability-focused competencies
 
-Improves sustainability competencies of future engineers.
-Relevance to EcoScopeAI
-Supports:
-• academic partnerships
-• capacity building
-• sustainability education initiatives
+🎯 Impact
 
-Citation
-Boubaker, A. (2025). Integrating the UN Sustainable Development Goals into Engineering Education: Pedagogical Approaches and Challenges. International Journal of Engineering Pedagogy (iJEP).
+Supports capacity building and training programs for future EcoScopeAI users and institutions.
 
-🚀 Research Impact
-✔ 6+ international publications
-✔ 4+ international conferences
-✔ 3 research awards
-✔ Research translated into real product (EcoScopeAI)
-✔ Applied AI with societal impact
+🚀 Research → Innovation → Startup
+
+All publications directly feed into:
+
+• EcoScopeAI algorithms
+• AI sustainability models
+• ESG analytics engines
+• real-world pilot deployments
+
+This ensures the platform is:
+
+✅ scientifically validated
+✅ policy aligned
+✅ industry ready
+✅ fundable & scalable
+
+🤝 Collaboration
+
+Interested in research collaboration, pilots, or funded projects?
+
+📧 Contact: Alaeddine Boubaker
+🌍 EcoScopeAI Founder
+🔗 LinkedIn: https://www.linkedin.com/in/alaa-boubaker/
