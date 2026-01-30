@@ -10,27 +10,27 @@ He is the creator of EcoScopeAI, an AI-driven sustainability intelligence framew
 ---
 
 ## 🎓 Academic & Professional Profile
-• AI-Engineer & Data scientist
-• Doctorate of Business Administration (DBA) candidate – Sustainability & AI  
-• Guest Lecturer in Data Science, AI, and Sustainability  
-• Rapporteur & Speaker at international conferences  
-• Published researcher in sustainability, engineering education, and AI governance  
+* AI-Engineer & Data scientist
+* Doctorate of Business Administration (DBA) candidate – Sustainability & AI  
+* Guest Lecturer in Data Science, AI, and Sustainability  
+* Rapporteur & Speaker at international conferences  
+* Published researcher in sustainability, engineering education, and AI governance  
 
 ---
 
 ## 🌍 Conferences & Engagements
-• World Association for Sustainable Development (London)  
-• AI & Sustainability governance sessions  
-• ESG & Digital Transformation forums  
-• International academic workshops  
+* World Association for Sustainable Development (London)  
+* AI & Sustainability governance sessions  
+* ESG & Digital Transformation forums  
+* International academic workshops  
 
 ---
 
 ## 📚 Publications
-• Integrating SDGs into Engineering Education – iJEP (Germany)  
-• Green Policies & Practices – Routledge  
-• Digital Horizons – Nova Science  
-• EcoScopeAI framework papers  
+* Integrating SDGs into Engineering Education – iJEP (Germany)  
+* Green Policies & Practices – Routledge  
+* Digital Horizons – Nova Science  
+* EcoScopeAI framework papers  
 
 ---
 
