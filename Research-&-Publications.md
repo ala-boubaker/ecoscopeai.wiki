@@ -13,11 +13,11 @@ All research directly informs the scientific architecture and algorithms behind 
 
 ## 🌍 Why This Research Matters
 
-• Enables automated carbon accounting (Scope 1–3)
-• Reduces compliance cost for SMEs
-• Supports CSRD & CBAM readiness
-• Improves sustainable decision-making with AI
-• Bridges research → policy → industry → startups
+* Enables automated carbon accounting (Scope 1–3)
+* Reduces compliance cost for SMEs
+* Supports CSRD & CBAM readiness
+* Improves sustainable decision-making with AI
+* Bridges research → policy → industry → startups
 
 ## 🟢 Sustainability & ClimateTech Research
 🌱 AI-Augmented Carbon Accounting with EcoScopeAI
@@ -37,10 +37,10 @@ Introduces EcoScopeAI, an AI-powered carbon accounting framework that:
 * reduces manual compliance burden for SMEs
 
 Proposes a scalable architecture combining:
-• data pipelines
-• emission-factor engines
-• predictive analytics
-• explainable AI dashboards
+* data pipelines
+* emission-factor engines
+* predictive analytics
+* explainable AI dashboards
 
 🎯 Impact
 
@@ -57,14 +57,14 @@ Overview
 
 Develops AI models for:
 
-• predictive maintenance of industrial equipment
-• CO₂ emission forecasting
-• ISO 14064 compliance monitoring
+* predictive maintenance of industrial equipment
+* CO₂ emission forecasting
+* ISO 14064 compliance monitoring
 
 Demonstrates how machine learning reduces:
-• downtime
-• energy waste
-• operational emissions
+* downtime
+* energy waste
+* operational emissions
 
 🎯 Impact
 
@@ -79,16 +79,16 @@ Extends EcoScopeAI toward industrial decarbonisation & smart manufacturing.
 
 🏆 Awards
 
-• Innovative Research Award – Supply Chain Domain
+* Innovative Research Award – Supply Chain Domain
 
 Overview
 
 Explores how AI enhances:
 
-• sustainable supply chains
-• green logistics
-• trade efficiency
-• ESG-driven decision systems
+* sustainable supply chains
+* green logistics
+* trade efficiency
+* ESG-driven decision systems
 
 Research later published as a chapter in:
 
@@ -109,8 +109,8 @@ A Machine Learning Approach to the Wirecard Case
 
 🏆 Awards
 
-• Best Researcher in Fraud Detection & AI
-• Best Paper Award
+* Best Researcher in Fraud Detection & AI
+* Best Paper Award
 
 🔗 Publication (Nova Science Publishers):
 https://novapublishers.com/shop/digital-horizons-innovating-public-administration-engineering-and-sustainable-business/
@@ -119,9 +119,9 @@ Overview
 
 Combines:
 
-• Isolation Forest (anomaly detection)
-• XGBoost (prediction)
-• NLP sentiment analysis
+* Isolation Forest (anomaly detection)
+* XGBoost (prediction)
+* NLP sentiment analysis
 
 for early fraud detection and market-risk forecasting.
 
@@ -138,9 +138,9 @@ Overview
 
 Applies:
 
-• sentiment analysis
-• ESG risk scoring
-• financial indicators
+* sentiment analysis
+* ESG risk scoring
+* financial indicators
 
 to predict stock performance using social signals.
 
@@ -161,9 +161,9 @@ Overview
 
 Investigates how SDGs can be embedded into engineering curricula through:
 
-• project-based learning
-• interdisciplinary collaboration
-• sustainability-focused competencies
+* project-based learning
+* interdisciplinary collaboration
+* sustainability-focused competencies
 
 🎯 Impact
 
@@ -173,10 +173,10 @@ Supports capacity building and training programs for future EcoScopeAI users and
 
 All publications directly feed into:
 
-• EcoScopeAI algorithms
-• AI sustainability models
-• ESG analytics engines
-• real-world pilot deployments
+* EcoScopeAI algorithms
+* AI sustainability models
+* ESG analytics engines
+* real-world pilot deployments
 
 This ensures the platform is:
 
