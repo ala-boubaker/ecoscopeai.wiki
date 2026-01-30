@@ -45,6 +45,7 @@ This enables management to make data-driven sustainability decisions.
 
 2️⃣ Carbon Calculator Engine
 📸 Screenshot
+<img width="2352" height="1291" alt="image" src="https://github.com/user-attachments/assets/73e2f5fb-2a15-4c75-b005-5c0ec9b46743" />
 
 👉 Carbon calculator / emissions calculation page
 
