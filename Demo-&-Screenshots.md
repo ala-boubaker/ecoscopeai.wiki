@@ -3,13 +3,13 @@ EcoScopeAI Platform Walkthrough
 
 This section demonstrates the core capabilities of EcoScopeAI, an AI-powered sustainability intelligence platform aligned with:
 
-ISO 14064 / ISO 14067
+* ISO 14064 / ISO 14067
 
-CSRD
+* CSRD
 
-CBAM
+* CBAM
 
-GHG Protocol (Scope 1–3)
+* GHG Protocol (Scope 1–3)
 
 The screenshots below illustrate how organizations collect data, calculate emissions, detect anomalies, forecast risks, and generate compliance reports automatically.
 
@@ -20,27 +20,25 @@ The screenshots below illustrate how organizations collect data, calculate emiss
 
 Show:
 
-Total emissions
+* Total emissions
 
-Scope 1 / 2 / 3 split
+* Scope 1 / 2 / 3 split
 
-KPI cards
+* KPI cards
 
-charts
-
-📝 Text
+* charts
 
 EcoScopeAI provides a real-time ESG dashboard that consolidates emissions, energy consumption, and sustainability KPIs across all operations.
 
 Users instantly see:
 
-Scope 1–3 emissions
+* Scope 1–3 emissions
 
-energy intensity
+* energy intensity
 
-supplier impacts
+* supplier impacts
 
-compliance readiness
+* compliance readiness
 
 This enables management to make data-driven sustainability decisions.
 
@@ -51,25 +49,23 @@ This enables management to make data-driven sustainability decisions.
 
 Show:
 
-inputs
+* inputs
 
-emission factors
+* emission factors
 
-results
-
-📝 Text
+* results
 
 The Carbon Calculator automatically converts activity data (energy, fuel, travel, waste, procurement) into CO₂e using standardized emission factors (DEFRA, ISO 14064/14067).
 
 Features:
 
-automated calculations
+* automated calculations
 
-factor database
+* factor database
 
-audit trail
+* audit trail
 
-multi-source import (CSV/API/IoT)
+* multi-source import (CSV/API/IoT)
 
 3️⃣ Data Import & Integration
 📸 Screenshot
@@ -78,69 +74,65 @@ multi-source import (CSV/API/IoT)
 
 Show:
 
-CSV upload
+* CSV upload
 
-connectors
+* connectors
 
-logs
-
-📝 Text
+* logs
 
 EcoScopeAI supports multiple data sources:
 
-ERP systems
+* ERP systems
 
-IoT smart meters
+* IoT smart meters
 
-supplier reports
+* supplier reports
 
-spreadsheets
+* spreadsheets
 
-APIs
+* APIs
 
 This eliminates manual data collection and ensures traceable carbon accounting.
 
 4️⃣ Emissions Analysis by Source
 
-emissions by supplier
+**Emissions By Suppliers**
 <img width="1854" height="959" alt="image" src="https://github.com/user-attachments/assets/5c4f9a96-feb6-4d3d-b5b9-dea8d681c7a3" />
 <img width="1329" height="555" alt="image" src="https://github.com/user-attachments/assets/3f5c0c4c-b54c-45f9-9567-10a8a9063fc7" />
 
-by category
+**Emissions By Category**
 <img width="1853" height="957" alt="image" src="https://github.com/user-attachments/assets/981a97b5-9e29-436f-bd3f-cdd6a53d7606" />
 <img width="1535" height="670" alt="image" src="https://github.com/user-attachments/assets/719e7ca4-f950-4eb0-a2b6-bb88bc1a6987" />
 
-by waste
+**Emissions By Waste Type**
 <img width="1854" height="985" alt="image" src="https://github.com/user-attachments/assets/4bae415e-684d-4535-aabf-929a3f779fe2" />
 <img width="1589" height="665" alt="image" src="https://github.com/user-attachments/assets/d827b442-62a8-4104-9d6a-36c23dbc273c" />
 
-by travel mode
+**Emissions By Travel Mode**
 <img width="1978" height="1043" alt="image" src="https://github.com/user-attachments/assets/b969c2c3-6a4d-4ebe-a704-06137d64c902" />
 <img width="1498" height="620" alt="image" src="https://github.com/user-attachments/assets/58317b96-fdf9-4f04-93d9-d7454b41ee55" />
 
-by energy type
+**Emissions By Energy Type**
 <img width="1962" height="1067" alt="image" src="https://github.com/user-attachments/assets/db63f24d-73ce-4ffe-978f-e394f26322eb" />
 <img width="1426" height="601" alt="image" src="https://github.com/user-attachments/assets/f44ab5b0-be70-4e88-8ea5-f86c464cb36d" />
 
-by commute
+**Emissions By Commute Mode**
 <img width="1975" height="1044" alt="image" src="https://github.com/user-attachments/assets/2cb45608-158a-4f5a-8e34-5ba454dfb11f" />
 <img width="1460" height="610" alt="image" src="https://github.com/user-attachments/assets/856e50d4-ea56-41da-878a-95814363a3f8" />
 
-📝 Text
-
 The platform breaks down emissions by activity, enabling hotspot detection across the supply chain:
 
-suppliers
+* suppliers
 
-transportation
+* transportation
 
-energy use
+* energy use
 
-employee commute
+* employee commute
 
-waste streams
+* waste streams
 
-product categories
+* product categories
 
 This supports Scope 3 transparency and CBAM readiness.
 
@@ -149,15 +141,13 @@ This supports Scope 3 transparency and CBAM readiness.
 
 👉 anomaly detection / alerts view
 
-📝 Text
-
 AI models automatically detect unusual or abnormal patterns such as:
 
-sudden spikes in emissions
+* sudden spikes in emissions
 
-supplier outliers
+* supplier outliers
 
-inconsistent reporting
+* inconsistent reporting
 
 This helps organizations identify inefficiencies, errors, or potential compliance risks early.
 
@@ -166,44 +156,40 @@ This helps organizations identify inefficiencies, errors, or potential complianc
 
 👉 forecast / scenario comparison view
 
-📝 Text
-
 EcoScopeAI uses machine learning to forecast:
 
-energy consumption
+* energy consumption
 
-future emissions
+* future emissions
 
-cost impacts
+* cost impacts
 
-Users can simulate multiple scenarios:
+* Users can simulate multiple scenarios:
 
-energy switching
+* energy switching
 
-supplier replacement
+* supplier replacement
 
-efficiency improvements
+* efficiency improvements
 
-This supports strategic decarbonization planning.
+* This supports strategic decarbonization planning.
 
 7️⃣ ESG Intelligence & KPIs
 📸 Screenshot
 
 👉 KPI / ESG intelligence screen
 
-📝 Text
-
 The ESG Intelligence module translates raw emissions into decision-ready indicators:
 
-ESG scores
+* ESG scores
 
-SDG alignment
+* SDG alignment
 
-carbon intensity
+* carbon intensity
 
-reduction targets
+* reduction targets
 
-compliance gaps
+* compliance gaps
 
 This bridges sustainability data with business performance.
 
@@ -212,23 +198,21 @@ This bridges sustainability data with business performance.
 
 👉 final reports export page
 
-📝 Text
-
 EcoScopeAI automatically generates structured compliance reports:
 
-CSRD sustainability disclosures
+* CSRD sustainability disclosures
 
-CBAM product-level summaries
+* CBAM product-level summaries
 
-audit-ready carbon inventories
+* audit-ready carbon inventories
 
 Reports are exportable to:
 
-PDF
+* PDF
 
-Excel
+* Excel
 
-regulator formats
+* regulator formats
 
 Reducing reporting time from weeks to minutes.
 
@@ -237,17 +221,15 @@ Reducing reporting time from weeks to minutes.
 
 👉 CBAM product summary screen
 
-📝 Text
-
 For exporters, EcoScopeAI calculates embedded emissions per product, supporting CBAM compliance.
 
 This enables:
 
-product carbon intensity tracking
+* product carbon intensity tracking
 
-customs documentation
+* customs documentation
 
-supplier verification
+* supplier verification
 
 🔟 Full Workflow Overview
 
