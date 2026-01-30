@@ -1,5 +1,5 @@
-**📄 Demo & Screenshots**
-**EcoScopeAI Platform Walkthrough**
+# **📄 Demo & Screenshots**
+# **EcoScopeAI Platform Walkthrough**
 
 This section demonstrates the core capabilities of EcoScopeAI, an AI-powered sustainability intelligence platform aligned with:
 
