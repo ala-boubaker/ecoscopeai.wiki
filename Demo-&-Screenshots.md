@@ -43,7 +43,7 @@ Users instantly see:
 
 This enables management to make data-driven sustainability decisions.
 
-2️⃣ Carbon Calculator Engine
+## 2️⃣ Carbon Calculator Engine
 📸 Screenshot
 <img width="2352" height="1291" alt="image" src="https://github.com/user-attachments/assets/73e2f5fb-2a15-4c75-b005-5c0ec9b46743" />
 
@@ -69,7 +69,7 @@ Features:
 
 * multi-source import (CSV/API/IoT)
 
-3️⃣ Data Import & Integration
+## 3️⃣ Data Import & Integration
 📸 Screenshot
 
 👉 Data upload/import interface
@@ -96,7 +96,7 @@ EcoScopeAI supports multiple data sources:
 
 This eliminates manual data collection and ensures traceable carbon accounting.
 
-4️⃣ Emissions Analysis by Source
+## 4️⃣ Emissions Analysis by Source
 
 **Emissions By Suppliers** 📸 Screenshot
 <img width="1854" height="959" alt="image" src="https://github.com/user-attachments/assets/5c4f9a96-feb6-4d3d-b5b9-dea8d681c7a3" />
@@ -144,7 +144,7 @@ The platform breaks down emissions by activity, enabling hotspot detection acros
 
 This supports Scope 3 transparency and CBAM readiness.
 
-5️⃣ AI Anomaly Detection
+## 5️⃣ AI Anomaly Detection
 📸 Screenshot
 <img width="2450" height="1314" alt="image" src="https://github.com/user-attachments/assets/02c380da-f046-4323-9348-04d4dd3ea96d" />
 
@@ -160,7 +160,7 @@ AI models automatically detect unusual or abnormal patterns such as:
 
 This helps organizations identify inefficiencies, errors, or potential compliance risks early.
 
-6️⃣ Forecasting & Scenario Simulation
+## 6️⃣ Forecasting & Scenario Simulation
 📸 Screenshot
 <img width="2153" height="1397" alt="image" src="https://github.com/user-attachments/assets/993eb63f-02da-467f-a0db-6184b0966c60" />
 📸 Screenshot
@@ -186,7 +186,7 @@ EcoScopeAI uses machine learning to forecast:
 
 * This supports strategic decarbonization planning.
 
-7️⃣ ESG Intelligence & KPIs
+## 7️⃣ ESG Intelligence & KPIs
 📸 Screenshot
 <img width="1552" height="937" alt="image" src="https://github.com/user-attachments/assets/1f4d96d1-3b36-4d83-81eb-4f42a1e4b29d" />
 📸 Screenshot
@@ -208,7 +208,7 @@ The ESG Intelligence module translates raw emissions into decision-ready indicat
 
 This bridges sustainability data with business performance.
 
-8️⃣ CSRD & CBAM Reporting
+## 8️⃣ CSRD & CBAM Reporting
 📸 Screenshot
 <img width="1600" height="930" alt="image" src="https://github.com/user-attachments/assets/da19845f-70ba-48c9-8452-8fdfbdf24d13" />
 
@@ -235,7 +235,7 @@ Reports are exportable to:
 
 Reducing reporting time from weeks to minutes.
 
-9️⃣ Product-Level CBAM Summary
+## 9️⃣ Product-Level CBAM Summary
 
 👉 CBAM product summary screen
 
@@ -249,6 +249,6 @@ This enables:
 
 * supplier verification
 
-🔟 Full Workflow Overview
+## 🔟 Full Workflow Overview
 
 From data ingestion → AI analysis → reporting, EcoScopeAI provides an end-to-end carbon intelligence system for SMEs and supply chains.
