@@ -5,11 +5,11 @@ EcoScopeAI is an open-source research and development platform that builds **dig
 
 Instead of proprietary ESG tools, EcoScopeAI develops:
 
-• open emission factor datasets  
-• open carbon calculation engines  
-• open APIs and data standards  
-• ISO 14064 / ISO 14067 compliant methodologies  
-• AI-driven sustainability intelligence  
+* open emission factor datasets  
+* open carbon calculation engines  
+* open APIs and data standards  
+* ISO 14064 / ISO 14067 compliant methodologies  
+* AI-driven sustainability intelligence  
 
 The mission is to make **environmental intelligence accessible to everyone**, especially SMEs, researchers, public institutions, and emerging economies.
 
@@ -19,11 +19,11 @@ The mission is to make **environmental intelligence accessible to everyone**, es
 
 To create a **global, interoperable sustainability data space** that enables:
 
-• transparent supply chains  
-• affordable carbon accounting  
-• CSRD & CBAM readiness  
-• evidence-based climate policy  
-• digital sovereignty for SMEs  
+* transparent supply chains  
+* affordable carbon accounting  
+* CSRD & CBAM readiness  
+* evidence-based climate policy  
+* digital sovereignty for SMEs  
 
 EcoScopeAI supports the transition toward **sustainable and traceable global trade**.
 
@@ -53,14 +53,14 @@ So anyone can build sustainability solutions on top.
 
 ## 🧩 What We Provide
 
-• Open emission factor database  
-• Scope 1–2–3 carbon calculators  
-• ISO-compliant accounting engine  
-• AI forecasting models  
-• Supply-chain footprint analysis  
-• CSRD/CBAM reporting support  
-• Open documentation & standards  
-• Reproducible research methods  
+* Open emission factor database  
+* Scope 1–2–3 carbon calculators  
+* ISO-compliant accounting engine  
+* AI forecasting models  
+* Supply-chain footprint analysis  
+* CSRD/CBAM reporting support  
+* Open documentation & standards  
+* Reproducible research methods  
 
 All components are released under open licenses.
 
@@ -70,10 +70,10 @@ All components are released under open licenses.
 
 We collaborate with:
 
-• universities  
-• research centers  
-• SMEs  
-• policymakers  
-• open-source communities  
+* universities  
+* research centers  
+* SMEs  
+* policymakers  
+* open-source communities  
 
 Join us to co-create an **open climate intelligence ecosystem**.
