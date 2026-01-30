@@ -14,9 +14,6 @@ This section demonstrates the core capabilities of EcoScopeAI, an AI-powered sus
 The screenshots below illustrate how organizations collect data, calculate emissions, detect anomalies, forecast risks, and generate compliance reports automatically.
 
 ## 1️⃣ ESG & Carbon Dashboard (System Overview)
-📸 Screenshot
-<img width="1854" height="999" alt="image" src="https://github.com/user-attachments/assets/eda6f086-cf67-4b0f-9fa3-8a063cd76198" />
-
 👉 Main homepage dashboard
 
 Show:
@@ -43,10 +40,10 @@ Users instantly see:
 
 This enables management to make data-driven sustainability decisions.
 
-## 2️⃣ Carbon Calculator Engine
 📸 Screenshot
-<img width="2352" height="1291" alt="image" src="https://github.com/user-attachments/assets/73e2f5fb-2a15-4c75-b005-5c0ec9b46743" />
+<img width="1854" height="999" alt="image" src="https://github.com/user-attachments/assets/eda6f086-cf67-4b0f-9fa3-8a063cd76198" />
 
+## 2️⃣ Carbon Calculator Engine
 👉 Carbon calculator / emissions calculation page
 
 Show:
@@ -69,9 +66,10 @@ Features:
 
 * multi-source import (CSV/API/IoT)
 
-## 3️⃣ Data Import & Integration
 📸 Screenshot
+<img width="2352" height="1291" alt="image" src="https://github.com/user-attachments/assets/73e2f5fb-2a15-4c75-b005-5c0ec9b46743" />
 
+## 3️⃣ Data Import & Integration
 👉 Data upload/import interface
 
 Show:
@@ -97,6 +95,21 @@ EcoScopeAI supports multiple data sources:
 This eliminates manual data collection and ensures traceable carbon accounting.
 
 ## 4️⃣ Emissions Analysis by Source
+The platform breaks down emissions by activity, enabling hotspot detection across the supply chain:
+
+* suppliers
+
+* transportation
+
+* energy use
+
+* employee commute
+
+* waste streams
+
+* product categories
+
+This supports Scope 3 transparency and CBAM readiness.
 
 **Emissions By Suppliers** 📸 Screenshot
 <img width="1854" height="959" alt="image" src="https://github.com/user-attachments/assets/5c4f9a96-feb6-4d3d-b5b9-dea8d681c7a3" />
@@ -128,26 +141,7 @@ This eliminates manual data collection and ensures traceable carbon accounting.
 📸 Screenshot
 <img width="1460" height="610" alt="image" src="https://github.com/user-attachments/assets/856e50d4-ea56-41da-878a-95814363a3f8" />
 
-The platform breaks down emissions by activity, enabling hotspot detection across the supply chain:
-
-* suppliers
-
-* transportation
-
-* energy use
-
-* employee commute
-
-* waste streams
-
-* product categories
-
-This supports Scope 3 transparency and CBAM readiness.
-
 ## 5️⃣ AI Anomaly Detection
-📸 Screenshot
-<img width="2450" height="1314" alt="image" src="https://github.com/user-attachments/assets/02c380da-f046-4323-9348-04d4dd3ea96d" />
-
 👉 anomaly detection / alerts view
 
 AI models automatically detect unusual or abnormal patterns such as:
@@ -160,12 +154,10 @@ AI models automatically detect unusual or abnormal patterns such as:
 
 This helps organizations identify inefficiencies, errors, or potential compliance risks early.
 
-## 6️⃣ Forecasting & Scenario Simulation
 📸 Screenshot
-<img width="2153" height="1397" alt="image" src="https://github.com/user-attachments/assets/993eb63f-02da-467f-a0db-6184b0966c60" />
-📸 Screenshot
-<img width="2000" height="1372" alt="image" src="https://github.com/user-attachments/assets/4f0c9a8e-470c-4db3-b25d-97d3fbf46d1d" />
+<img width="2450" height="1314" alt="image" src="https://github.com/user-attachments/assets/02c380da-f046-4323-9348-04d4dd3ea96d" />
 
+## 6️⃣ Forecasting & Scenario Simulation
 👉 forecast / scenario comparison view
 
 EcoScopeAI uses machine learning to forecast:
@@ -186,12 +178,14 @@ EcoScopeAI uses machine learning to forecast:
 
 * This supports strategic decarbonization planning.
 
+📸 Screenshot
+<img width="2153" height="1397" alt="image" src="https://github.com/user-attachments/assets/993eb63f-02da-467f-a0db-6184b0966c60" />
+📸 Screenshot
+<img width="2000" height="1372" alt="image" src="https://github.com/user-attachments/assets/4f0c9a8e-470c-4db3-b25d-97d3fbf46d1d" />
+
 ## 7️⃣ ESG Intelligence & KPIs
 📸 Screenshot
 <img width="1552" height="937" alt="image" src="https://github.com/user-attachments/assets/1f4d96d1-3b36-4d83-81eb-4f42a1e4b29d" />
-📸 Screenshot
-<img width="1854" height="902" alt="image" src="https://github.com/user-attachments/assets/585d448e-f73a-492c-9edd-6c2c6ad29e15" />
-
 👉 KPI / ESG intelligence screen
 
 The ESG Intelligence module translates raw emissions into decision-ready indicators:
@@ -208,13 +202,10 @@ The ESG Intelligence module translates raw emissions into decision-ready indicat
 
 This bridges sustainability data with business performance.
 
+📸 Screenshot
+<img width="1854" height="902" alt="image" src="https://github.com/user-attachments/assets/585d448e-f73a-492c-9edd-6c2c6ad29e15" />
+
 ## 8️⃣ CSRD & CBAM Reporting
-📸 Screenshot
-<img width="1600" height="930" alt="image" src="https://github.com/user-attachments/assets/da19845f-70ba-48c9-8452-8fdfbdf24d13" />
-
-📸 Screenshot
-<img width="1375" height="612" alt="image" src="https://github.com/user-attachments/assets/7e810d5f-942f-4c5b-ae63-fd3e38251d77" />
-
 👉 final reports export page
 
 EcoScopeAI automatically generates structured compliance reports:
@@ -235,8 +226,13 @@ Reports are exportable to:
 
 Reducing reporting time from weeks to minutes.
 
-## 9️⃣ Product-Level CBAM Summary
+📸 Screenshot
+<img width="1600" height="930" alt="image" src="https://github.com/user-attachments/assets/da19845f-70ba-48c9-8452-8fdfbdf24d13" />
 
+📸 Screenshot
+<img width="1375" height="612" alt="image" src="https://github.com/user-attachments/assets/7e810d5f-942f-4c5b-ae63-fd3e38251d77" />
+
+## 9️⃣ Product-Level CBAM Summary
 👉 CBAM product summary screen
 
 For exporters, EcoScopeAI calculates embedded emissions per product, supporting CBAM compliance.
@@ -250,5 +246,4 @@ This enables:
 * supplier verification
 
 ## 🔟 Full Workflow Overview
-
 From data ingestion → AI analysis → reporting, EcoScopeAI provides an end-to-end carbon intelligence system for SMEs and supply chains.
