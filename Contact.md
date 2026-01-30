@@ -12,7 +12,7 @@ ala.boubaker@gmail.com
 ---
 
 We welcome:
-• partnerships  
-• pilots  
-• research collaborations  
-• funding opportunities
+* partnerships  
+* pilots  
+* research collaborations  
+* funding opportunities
