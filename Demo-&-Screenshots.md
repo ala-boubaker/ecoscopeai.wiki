@@ -13,7 +13,7 @@ This section demonstrates the core capabilities of EcoScopeAI, an AI-powered sus
 
 The screenshots below illustrate how organizations collect data, calculate emissions, detect anomalies, forecast risks, and generate compliance reports automatically.
 
-1️⃣ ESG & Carbon Dashboard (System Overview)
+## 1️⃣ ESG & Carbon Dashboard (System Overview)
 📸 Screenshot
 <img width="1854" height="999" alt="image" src="https://github.com/user-attachments/assets/eda6f086-cf67-4b0f-9fa3-8a063cd76198" />
 
