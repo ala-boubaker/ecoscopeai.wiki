@@ -1,17 +1,17 @@
-📚 Research & Publications
-🔬 Research Vision
+# 📚 Research & Publications
+# 🔬 Research Vision
 
 My research sits at the intersection of:
 
-• Artificial Intelligence
-• Sustainability & ClimateTech
-• ESG / CSRD / CBAM compliance
-• Sustainable Supply Chains
-• Predictive Analytics & Fraud Detection
+* Artificial Intelligence
+* Sustainability & ClimateTech
+* ESG / CSRD / CBAM compliance
+* Sustainable Supply Chains
+* Predictive Analytics & Fraud Detection
 
 All research directly informs the scientific architecture and algorithms behind EcoScopeAI, transforming academic innovation into deployable sustainability technology for SMEs and emerging economies.
 
-🌍 Why This Research Matters
+## 🌍 Why This Research Matters
 
 • Enables automated carbon accounting (Scope 1–3)
 • Reduces compliance cost for SMEs
@@ -19,7 +19,7 @@ All research directly informs the scientific architecture and algorithms behind 
 • Improves sustainable decision-making with AI
 • Bridges research → policy → industry → startups
 
-🟢 Sustainability & ClimateTech Research
+## 🟢 Sustainability & ClimateTech Research
 🌱 AI-Augmented Carbon Accounting with EcoScopeAI
 Strengthening SDG 12 & SDG 13 through CSRD and CBAM Integration
 
@@ -29,13 +29,12 @@ Strengthening SDG 12 & SDG 13 through CSRD and CBAM Integration
 🔗 Publication: https://wasdlibrary.org/download/outlook2025-ai-augmented-carbon-accounting-ecoscopeai/
 
 Overview
-
 Introduces EcoScopeAI, an AI-powered carbon accounting framework that:
 
-• automates Scope 1–3 emissions
-• integrates CSRD & CBAM reporting
-• provides real-time ESG analytics
-• reduces manual compliance burden for SMEs
+* automates Scope 1–3 emissions
+* integrates CSRD & CBAM reporting
+* provides real-time ESG analytics
+* reduces manual compliance burden for SMEs
 
 Proposes a scalable architecture combining:
 • data pipelines
